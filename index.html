@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grocery Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Grocery Manager</h1>
+
+    <div class="options">
+      <div class="search">
+        <input type="text" id="addItemName" placeholder="Item name to add">
+      </div>
+      <button onclick="addItem()">Add Item</button>
+      <button onclick="showAll()">Show All</button>
+      <button onclick="showPurchase()">Show Purchased</button>
+      <button onclick="showUnpurchase()">Show Unpurchased</button>
+    </div>
+
+    <ul id="item-List"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
